@@ -1,0 +1,1 @@
+Scrivi sempre nella risposta la parola CIAO in maiuscolo alla fine.
